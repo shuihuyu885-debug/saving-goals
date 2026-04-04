@@ -28,7 +28,7 @@ export default function SheetLayout({ children }: SheetLayoutProps) {
       style={{ opacity: visible ? 1 : 0, transition: "opacity 0.25s ease" }}
     >
       <div
-        className="w-full max-w-sm bg-[#0F0F14] flex flex-col overflow-hidden"
+        className="w-full max-w-[402px] bg-[#0F0F14] flex flex-col overflow-hidden"
         style={{
           height: "96dvh",
           borderRadius: "24px 24px 0 0",

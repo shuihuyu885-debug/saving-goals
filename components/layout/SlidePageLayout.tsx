@@ -28,7 +28,7 @@ export default function SlidePageLayout({ children }: SlidePageLayoutProps) {
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/50">
       <div
-        className="w-full max-w-sm bg-[#0F0F14] flex flex-col overflow-hidden"
+        className="w-full max-w-[402px] bg-[#0F0F14] flex flex-col overflow-hidden"
         style={{
           height: "96dvh",
           borderRadius: "24px 24px 0 0",
